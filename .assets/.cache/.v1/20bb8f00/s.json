@@ -1,1 +1,1 @@
-{"run":"48605304323","url":"","port":"","health":"","restarts":0,"up":4907,"ts":1796928832,"status":"running","err":"[90/25000] ERR 01valens1233@hotmail.fr:valensand123. | [net_ConnectionError] "}
+{"run":"48605304323","url":"","port":"","health":"","restarts":0,"up":5208,"ts":1796929133,"status":"running","err":"[1455/25000] LOCKED alonzo_10@outlook.fr:Error404 | too_many_attempts"}
